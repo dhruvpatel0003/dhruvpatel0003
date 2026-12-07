@@ -67,14 +67,15 @@ Also exploring or using: SQL Server, Celery, Ollama, REST APIs, LLM integration 
 ## 🧭 My Engineering Approach
 
 ```mermaid
-graph TD
-    A["Discovery"] --> B["Requirements Engineering"]
-    B --> C["Feasibility and Costing"]
-    C --> D["Architecture and Design"]
+%%{init: {"flowchart": {"htmlLabels": false, "nodeSpacing": 40, "rankSpacing": 40}, "themeVariables": {"fontSize": "14px"}}}%%
+flowchart TD
+    A["Discovery"] --> B["Requirements<br/>Engineering"]
+    B --> C["Feasibility<br/>and Costing"]
+    C --> D["Architecture<br/>and Design"]
     D --> E["Implementation"]
-    E --> F["Testing, Verification and Validation"]
+    E --> F["Testing, Verification<br/>and Validation"]
     F --> G["Deployment"]
-    G --> H["Evaluation and Evolution"]
+    G --> H["Evaluation<br/>and Evolution"]
     H -->|Feedback| B
 ```
 
