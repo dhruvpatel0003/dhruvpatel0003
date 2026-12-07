@@ -1,23 +1,92 @@
-![MasterHead](https://i.pinimg.com/originals/41/82/a9/4182a9dd330c6442c4a1fbc78274d838.png)
-<h1 align="center">Hi 👋, I'm Dhruv Patel</h1>
-<h3 align="center">A passionate about Developing product </h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/5ddf73ad3a205111cf8c686f687fc216c2946a75005718c8da5b837ad9de78c9/68747470733a2f2f7468756d62732e6766796361742e636f6d2f4576696c4e657874446576696c666973682d736d616c6c2e676966">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dhruvpatel0003&label=Profile%20views&color=0e75b6&style=flat" alt="dhruvpatel0003" /> </p>
-
-- 💬 Ask me about **React, NodeJs, Java and Flutter**
-
-- 📫 How to reach me **dhruvpatel152002@gmail.com**
-
-- ⚡ Fun fact **I am very funny😁**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/dhruv-patel-4033a0255" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhruv-patel-4033a0255" height="30" width="40" /></a>
-<a href="https://codesandbox.com/dhruv_003" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="dhruv_003" height="30" width="40" /></a>
-<a href="https://instagram.com/dh_emjb_003" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dh_emjb_003" height="30" width="40" /></a>
+<h1 align="center">Hi there 👋, I'm Dhruv Patel</h1>
+<h3 align="center">Software Engineer | AI Systems | Product Engineering</h3>
+<p align="center">From writing code to engineering reliable, meaningful software products.</p>
+<p align="center">
+  <a href="https://dhruvpatel0003.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/dhruv-patel-4033a0255/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:dhruvpatel150203@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+## 👨‍💻 About Me
 
+Hello everyone! I'm Dhruv, a software engineer and product enthusiast based in Hoboken, New Jersey.
 
+- 🎓 Pursuing an M.S. in Software Engineering at Stevens Institute of Technology (expected May 2027).
+- 💼 Previously worked as a Software Engineer and Software Engineer Intern at S&P Global.
+- 🌱 Exploring .NET, AI-assisted software engineering, local LLMs and scalable system design.
+- 🛠️ Building full-stack applications and exploring independent software products.
+- 🔬 Interested in empirical software engineering, requirements quality and systems integration.
+- 🤝 Open to collaboration and software engineering opportunities.
+
+## 🚀 Featured Projects
+
+| Project | Focus | Status / Links |
+|---|---|---|
+| Agentic Paper Trader | AI-assisted paper trading, deterministic risk checks, human approval and auditability | MVP completed · [Repository](https://github.com/sandhya1631/agentic-paper-trader) |
+| ChatCollab | Local human–AI software-team collaboration and Ollama experimentation | Local prototype completed · [Repository](https://github.com/dhruvpatel0003/ssw625-ChatCollab) |
+| EduResumePRO | Full-stack development, observability, Docker and CI/CD | [Repository](https://github.com/dhruvpatel0003/eduResumePRO) |
+| DADU Templates | Local-first AI-assisted template generation and brand asset management | Feasibility & architecture in progress |
+| Acorn Bakers ERP | Bakery operations, production, inventory and wholesale management | Discovery & market research |
+
+Explore project details, lifecycle progress and design work on my [personal portfolio](https://dhruvpatel0003.github.io/).
+
+## 🔬 Research & Academic Work
+
+- **SpecMine — Specification Completeness & Verifiability:** Empirical investigation of associations between specification characteristics and spec-to-code implementation outcomes.
+- **Ariane 5 — Systems Engineering Failure Analysis:** Academic case study of system requirements, integration, verification and validation.
+- **Verification vs. Validation:** Individual systems integration study exploring the distinction between conformance to specifications and fulfillment of stakeholder needs.
+
+These are academic research and coursework, not claims of peer-reviewed publication.
+
+## 🎨 Design & Prototyping
+
+I explore AI-assisted UI/UX design with Figma, translating requirements into interface screens and operator workflows.
+
+**Agentic Paper Trader:** [Explore the Figma design](https://www.figma.com/design/Kqvkhdyba8CkbC9XTzaKDi/AgenticPaperTrader?node-id=22-7782&t=P4kVa2erPsRlR7Yk-1) · [Portfolio previews](https://dhruvpatel0003.github.io/)
+
+## 🛠️ Technologies & Tools
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=python,js,ts,cs,java,dart,html,css)
+
+**Frameworks & Application Development**
+
+![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,dotnet,flutter)
+
+**Databases & Storage**
+
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,firebase,supabase)
+
+**DevOps, Design & Engineering Tools**
+
+![Tools](https://skillicons.dev/icons?i=docker,git,github,githubactions,prometheus,grafana,figma,postman,linux,vscode,visualstudio)
+
+Also exploring or using: SQL Server, Celery, Ollama, REST APIs, LLM integration and Render.
+
+## 🧭 My Engineering Approach
+
+```mermaid
+graph TD
+    A["Discovery"] --> B["Requirements Engineering"]
+    B --> C["Feasibility and Costing"]
+    C --> D["Architecture and Design"]
+    D --> E["Implementation"]
+    E --> F["Testing, Verification and Validation"]
+    F --> G["Deployment"]
+    G --> H["Evaluation and Evolution"]
+    H -->|Feedback| B
+```
+
+I aim to apply requirements traceability, architecture diagrams, design decisions, risk analysis, testing and milestone tracking throughout my projects, not just focus on the final code.
+
+## 📫 Let's Connect
+
+- 🌐 [Portfolio](https://dhruvpatel0003.github.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/dhruv-patel-4033a0255/)
+- 📧 [Email](mailto:dhruvpatel150203@gmail.com)
+
+---
+
+<p align="center"><i>Always learning, building, and exploring better ways to engineer software.</i></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=dhruvpatel0003&label=Profile%20views&color=6366f1&style=flat" alt="Profile view counter" /></p>
