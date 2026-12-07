@@ -67,7 +67,7 @@ Also exploring or using: SQL Server, Celery, Ollama, REST APIs, LLM integration 
 ## 🧭 My Engineering Approach
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false, "nodeSpacing": 40, "rankSpacing": 40}, "themeVariables": {"fontSize": "14px"}}}%%
+%%{init: {"flowchart": {"nodeSpacing": 35, "rankSpacing": 40}, "themeVariables": {"fontSize": "14px"}}}%%
 flowchart TD
     A["Discovery"] --> B["Requirements<br/>Engineering"]
     B --> C["Feasibility<br/>and Costing"]
